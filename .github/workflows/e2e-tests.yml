@@ -8,7 +8,7 @@ on:
         required: true
         default: 'http://localhost:3000'
       browser:
-        description: 'Escolha o navegador de sua prefernencia'
+        description: 'Escolha o navegador de sua prefernencia (electron, chrome, firefox, edge)'
         required: true
         default: 'chrome'
 
