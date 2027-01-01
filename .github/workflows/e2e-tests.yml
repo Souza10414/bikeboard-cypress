@@ -21,6 +21,6 @@ jobs:
         if: always()
         with:
           name: cypress-screenshots-chrome
-          panth: cypress/screenshots
+          path: cypress/screenshots
 
 
