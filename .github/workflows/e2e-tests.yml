@@ -21,6 +21,6 @@ jobs:
         if: always()
         with:
           name: cypress-screenshorts-chrome
-          panth: cypress/screenshorts
+          panth: cypress/screenshots
 
 
