@@ -20,7 +20,7 @@ jobs:
         uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: cypress-screenshorts-chrome
+          name: cypress-screenshots-chrome
           panth: cypress/screenshots
 
 
